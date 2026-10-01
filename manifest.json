@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.andreas.storefront",
+  "name": "Storefront",
+  "version": "0.1.0",
+  "author": "Andreas Yuji Fujiki",
+  "license": "MIT",
+  "description": "An app store for the Omarchy bar: search, install, remove and update packages from Arch, the AUR, Flatpak and Snap, and manage those sources.",
+  "homepage": "https://github.com/andreas-yuji-fujiki-dev/omarchy-storefront",
+  "repository": "https://github.com/andreas-yuji-fujiki-dev/omarchy-storefront",
+  "keywords": [
+    "app store",
+    "packages",
+    "pacman",
+    "aur",
+    "flatpak",
+    "snap",
+    "installer"
+  ],
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Storefront",
+    "description": "Search, install, remove and update apps from Arch, AUR, Flatpak and Snap",
+    "category": "System",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "aliases": [
+      "store",
+      "app store",
+      "packages",
+      "pacman",
+      "aur",
+      "flatpak",
+      "snap",
+      "install",
+      "software"
+    ]
+  }
+}
